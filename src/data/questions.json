@@ -2,571 +2,505 @@
     "HTML": [
         {
             "id": 1,
+            "question": "Which of the following are valid HTML elements?",
+            "options": [
+                "<div>",
+                "<main>",
+                "<foo>",
+                "<section>",
+                "<header>"
+            ],
+            "answer": [
+                "<div>",
+                "<main>",
+                "<section>",
+                "<header>"
+            ]
+        },
+        {
+            "id": 2,
             "question": "What does HTML stand for?",
             "options": [
                 "HyperText Markup Language",
                 "Hyperlink and Text Markup Language",
                 "Home Tool Markup Language",
-                "Hyperlinking Text Markup Language"
+                "Hyper Transfer Markup Language"
             ],
-            "answer": "HyperText Markup Language"
-        },
-        {
-            "id": 2,
-            "question": "Which HTML element is used for the largest heading?",
-            "options": [
-                "<h1>",
-                "<h6>",
-                "<head>",
-                "<heading>"
-            ],
-            "answer": "<h1>"
+            "answer": [
+                "HyperText Markup Language"
+            ]
         },
         {
             "id": 3,
-            "question": "Which attribute is used to provide a unique identifier to an HTML element?",
+            "question": "Which tags are used to define table content?",
             "options": [
-                "id",
-                "class",
-                "name",
-                "key"
+                "<table>",
+                "<tr>",
+                "<td>",
+                "<div>",
+                "<thead>"
             ],
-            "answer": "id"
+            "answer": [
+                "<table>",
+                "<tr>",
+                "<td>",
+                "<thead>"
+            ]
         },
         {
             "id": 4,
-            "question": "Which HTML element is used to create a hyperlink?",
+            "question": "Which HTML element is used for hyperlinks?",
             "options": [
                 "<a>",
                 "<link>",
                 "<href>",
-                "<anchor>"
+                "<nav>"
             ],
-            "answer": "<a>"
+            "answer": [
+                "<a>"
+            ]
         },
         {
             "id": 5,
-            "question": "Which element is used to insert an image in HTML?",
+            "question": "Which elements are used for semantic layout?",
             "options": [
-                "<img>",
-                "<image>",
-                "<picture>",
-                "<src>"
+                "<article>",
+                "<section>",
+                "<header>",
+                "<bold>"
             ],
-            "answer": "<img>"
+            "answer": [
+                "<article>",
+                "<section>",
+                "<header>"
+            ]
         },
         {
             "id": 6,
-            "question": "Which attribute specifies the URL of an image?",
+            "question": "Which attribute provides alternative text for images?",
             "options": [
+                "alt",
+                "title",
                 "src",
-                "href",
-                "link",
-                "url"
+                "aria-label"
             ],
-            "answer": "src"
+            "answer": [
+                "alt"
+            ]
         },
         {
             "id": 7,
-            "question": "What is the correct HTML element for a paragraph?",
-            "options": [
-                "<p>",
-                "<para>",
-                "<pg>",
-                "<paragraph>"
-            ],
-            "answer": "<p>"
-        },
-        {
-            "id": 8,
-            "question": "Which HTML element defines the title of a document?",
-            "options": [
-                "<title>",
-                "<head>",
-                "<meta>",
-                "<header>"
-            ],
-            "answer": "<title>"
-        },
-        {
-            "id": 9,
-            "question": "Which HTML element is used to create a list with bullets?",
+            "question": "Which tags are used to create lists?",
             "options": [
                 "<ul>",
                 "<ol>",
                 "<li>",
                 "<list>"
             ],
-            "answer": "<ul>"
+            "answer": [
+                "<ul>",
+                "<ol>",
+                "<li>"
+            ]
         },
         {
-            "id": 10,
-            "question": "Which HTML element is used to create a table row?",
+            "id": 8,
+            "question": "Which tags define a form in HTML?",
             "options": [
-                "<tr>",
-                "<td>",
-                "<th>",
-                "<row>"
+                "<form>",
+                "<input>",
+                "<button>",
+                "<span>"
             ],
-            "answer": "<tr>"
+            "answer": [
+                "<form>",
+                "<input>",
+                "<button>"
+            ]
         }
     ],
     "CSS": [
         {
             "id": 1,
-            "question": "What does CSS stand for?",
+            "question": "Which of the following are valid CSS units?",
             "options": [
-                "Cascading Style Sheets",
-                "Computer Style Sheets",
-                "Creative Style System",
-                "Custom Style Syntax"
+                "px",
+                "em",
+                "rem",
+                "%",
+                "pt"
             ],
-            "answer": "Cascading Style Sheets"
+            "answer": [
+                "px",
+                "em",
+                "rem",
+                "%"
+            ]
         },
         {
             "id": 2,
-            "question": "Which property is used to change the text color in CSS?",
+            "question": "Which properties can set text color?",
             "options": [
                 "color",
                 "text-color",
                 "font-color",
-                "text-style"
+                "foreground"
             ],
-            "answer": "color"
+            "answer": [
+                "color"
+            ]
         },
         {
             "id": 3,
-            "question": "Which CSS property controls the spacing between lines of text?",
+            "question": "Which properties are used for spacing?",
             "options": [
-                "line-height",
-                "letter-spacing",
-                "text-spacing",
-                "line-spacing"
+                "margin",
+                "padding",
+                "gap",
+                "border-spacing"
             ],
-            "answer": "line-height"
+            "answer": [
+                "margin",
+                "padding",
+                "gap"
+            ]
         },
         {
             "id": 4,
-            "question": "How do you select an element with id 'header' in CSS?",
+            "question": "Which properties can change background appearance?",
             "options": [
-                "#header",
-                ".header",
-                "header",
-                "*header"
+                "background-color",
+                "background-image",
+                "background-size",
+                "color"
             ],
-            "answer": "#header"
+            "answer": [
+                "background-color",
+                "background-image",
+                "background-size"
+            ]
         },
         {
             "id": 5,
-            "question": "Which property is used to change the background color of an element?",
+            "question": "Which properties are used for positioning?",
             "options": [
-                "background-color",
-                "bgcolor",
-                "color",
-                "background",
-                "bg-color"
+                "position",
+                "top",
+                "left",
+                "right",
+                "float"
             ],
-            "answer": "background-color"
+            "answer": [
+                "position",
+                "top",
+                "left",
+                "right"
+            ]
         },
         {
             "id": 6,
-            "question": "Which property is used to change the font of text?",
+            "question": "Which display values are valid?",
             "options": [
-                "font-family",
-                "font-style",
-                "text-font",
-                "font-type"
+                "block",
+                "inline",
+                "flex",
+                "grid",
+                "hidden"
             ],
-            "answer": "font-family"
+            "answer": [
+                "block",
+                "inline",
+                "flex",
+                "grid"
+            ]
         },
         {
             "id": 7,
-            "question": "Which value of 'position' property positions an element relative to its normal position?",
+            "question": "Which properties can change font style?",
             "options": [
-                "relative",
-                "absolute",
-                "fixed",
-                "static"
+                "font-family",
+                "font-size",
+                "font-weight",
+                "font-color"
             ],
-            "answer": "relative"
-        },
-        {
-            "id": 8,
-            "question": "Which property is used to hide an element but keep its space?",
-            "options": [
-                "visibility: hidden",
-                "display: none",
-                "opacity: 0",
-                "hidden: true"
-            ],
-            "answer": "visibility: hidden"
-        },
-        {
-            "id": 9,
-            "question": "Which CSS property is used to create space inside an element's border?",
-            "options": [
-                "padding",
-                "margin",
-                "spacing",
-                "border-spacing"
-            ],
-            "answer": "padding"
-        },
-        {
-            "id": 10,
-            "question": "Which CSS property is used to change the style of a border?",
-            "options": [
-                "border-style",
-                "border-type",
-                "border-width",
-                "border-design"
-            ],
-            "answer": "border-style"
+            "answer": [
+                "font-family",
+                "font-size",
+                "font-weight"
+            ]
         }
     ],
     "JavaScript": [
         {
             "id": 1,
-            "question": "Which keyword is used to declare a variable in JavaScript?",
+            "question": "Which keywords can declare a variable?",
             "options": [
                 "var",
                 "let",
                 "const",
-                "All of the above",
-                "none"
+                "define"
             ],
-            "answer": "All of the above"
+            "answer": [
+                "var",
+                "let",
+                "const"
+            ]
         },
         {
             "id": 2,
-            "question": "Which method is used to log output in JavaScript?",
+            "question": "Which methods can display output?",
             "options": [
                 "console.log()",
-                "print()",
                 "alert()",
-                "write()",
-                "log()"
+                "document.write()",
+                "print()"
             ],
-            "answer": "console.log()"
+            "answer": [
+                "console.log()",
+                "alert()",
+                "document.write()"
+            ]
         },
         {
             "id": 3,
-            "question": "What is the correct way to write a function in JavaScript?",
+            "question": "Which data types exist in JavaScript?",
             "options": [
-                "function myFunc() {}",
-                "def myFunc() {}",
-                "func myFunc() {}",
-                "function:myFunc() {}"
+                "string",
+                "number",
+                "boolean",
+                "object",
+                "function"
             ],
-            "answer": "function myFunc() {}"
+            "answer": [
+                "string",
+                "number",
+                "boolean",
+                "object",
+                "function"
+            ]
         },
         {
             "id": 4,
-            "question": "Which operator is used for strict equality in JavaScript?",
+            "question": "Which operators are used for comparison?",
             "options": [
-                "===",
                 "==",
-                "=",
-                "!=="
+                "===",
+                "!=",
+                "!==",
+                "="
             ],
-            "answer": "==="
+            "answer": [
+                "==",
+                "===",
+                "!=",
+                "!=="
+            ]
         },
         {
             "id": 5,
-            "question": "Which method is used to convert a JSON string to a JavaScript object?",
+            "question": "Which array methods modify the original array?",
             "options": [
-                "JSON.parse()",
-                "JSON.stringify()",
-                "JSON.convert()",
-                "JSON.toObject()"
+                "push()",
+                "pop()",
+                "map()",
+                "filter()",
+                "splice()"
             ],
-            "answer": "JSON.parse()"
+            "answer": [
+                "push()",
+                "pop()",
+                "splice()"
+            ]
         },
         {
             "id": 6,
-            "question": "Which symbol is used for comments in JavaScript?",
+            "question": "Which functions convert JSON?",
             "options": [
-                "//",
-                "/* */",
-                "#",
-                "Both // and /* */",
-                "!--"
+                "JSON.parse()",
+                "JSON.stringify()",
+                "JSON.toObject()",
+                "JSON.encode()"
             ],
-            "answer": "Both // and /* */"
+            "answer": [
+                "JSON.parse()",
+                "JSON.stringify()"
+            ]
         },
         {
             "id": 7,
-            "question": "Which method adds an element at the end of an array?",
+            "question": "Which statements are used for error handling?",
             "options": [
-                "push()",
-                "pop()",
-                "shift()",
-                "unshift()"
-            ],
-            "answer": "push()"
-        },
-        {
-            "id": 8,
-            "question": "Which method removes the last element from an array?",
-            "options": [
-                "pop()",
-                "push()",
-                "shift()",
-                "splice()"
-            ],
-            "answer": "pop()"
-        },
-        {
-            "id": 9,
-            "question": "What will 'typeof null' return in JavaScript?",
-            "options": [
-                "'object'",
-                "'null'",
-                "'undefined'",
-                "'value'"
-            ],
-            "answer": "'object'"
-        },
-        {
-            "id": 10,
-            "question": "Which keyword is used to handle exceptions in JavaScript?",
-            "options": [
-                "try/catch",
+                "try",
+                "catch",
+                "finally",
                 "throw",
-                "except",
-                "error",
-                "catch"
+                "break"
             ],
-            "answer": "try/catch"
+            "answer": [
+                "try",
+                "catch",
+                "finally",
+                "throw"
+            ]
         }
     ],
     "React": [
         {
             "id": 1,
-            "question": "Which hook is used to manage state in React?",
+            "question": "Which hooks manage state?",
             "options": [
                 "useState",
+                "useReducer",
                 "useEffect",
-                "useRef",
-                "useContext",
-                "useReducer"
+                "useMemo"
             ],
-            "answer": "useState"
+            "answer": [
+                "useState",
+                "useReducer"
+            ]
         },
         {
             "id": 2,
-            "question": "Which hook is used to perform side effects in React?",
+            "question": "Which hooks perform side effects?",
             "options": [
                 "useEffect",
-                "useMemo",
-                "useCallback",
-                "useState"
+                "useLayoutEffect",
+                "useMemo"
             ],
-            "answer": "useEffect"
+            "answer": [
+                "useEffect",
+                "useLayoutEffect"
+            ]
         },
         {
             "id": 3,
-            "question": "What is JSX in React?",
+            "question": "Which hooks improve performance?",
             "options": [
-                "A syntax extension to write HTML in JavaScript",
-                "A JavaScript library",
-                "A styling framework",
-                "A template engine"
+                "useMemo",
+                "useCallback",
+                "useEffect"
             ],
-            "answer": "A syntax extension to write HTML in JavaScript"
+            "answer": [
+                "useMemo",
+                "useCallback"
+            ]
         },
         {
             "id": 4,
-            "question": "How do you pass data from a parent component to a child component?",
+            "question": "Which hooks help with context and refs?",
             "options": [
-                "Props",
-                "State",
-                "Context",
-                "Refs",
-                "Redux"
+                "useContext",
+                "useRef",
+                "useId",
+                "useLayoutEffect"
             ],
-            "answer": "Props"
+            "answer": [
+                "useContext",
+                "useRef"
+            ]
         },
         {
             "id": 5,
-            "question": "Which method is used to update state in a class component?",
-            "options": [
-                "setState()",
-                "updateState()",
-                "changeState()",
-                "stateUpdate()"
-            ],
-            "answer": "setState()"
-        },
-        {
-            "id": 6,
-            "question": "Which attribute is used to handle events in React?",
-            "options": [
-                "onClick",
-                "onclick",
-                "handleClick",
-                "clickHandler",
-                "onPress"
-            ],
-            "answer": "onClick"
-        },
-        {
-            "id": 7,
-            "question": "React is mainly used for building what?",
-            "options": [
-                "User Interfaces",
-                "Backend APIs",
-                "Database schemas",
-                "Mobile OS",
-                "Servers"
-            ],
-            "answer": "User Interfaces"
-        },
-        {
-            "id": 8,
-            "question": "Which hook is used to reference a DOM element?",
-            "options": [
-                "useRef",
-                "useState",
-                "useEffect",
-                "useContext"
-            ],
-            "answer": "useRef"
-        },
-        {
-            "id": 9,
-            "question": "What is the default export in a React component file?",
-            "options": [
-                "A function or class component",
-                "An object",
-                "A string",
-                "An array"
-            ],
-            "answer": "A function or class component"
-        },
-        {
-            "id": 10,
-            "question": "Which method is used to render a React component to the DOM?",
+            "question": "Which methods can render components?",
             "options": [
                 "ReactDOM.render()",
-                "React.render()",
-                "DOM.render()",
-                "renderDOM()"
+                "createRoot()",
+                "hydrateRoot()",
+                "renderComponent()"
             ],
-            "answer": "ReactDOM.render()"
+            "answer": [
+                "ReactDOM.render()",
+                "createRoot()",
+                "hydrateRoot()"
+            ]
         }
     ],
     "React Native": [
         {
             "id": 1,
-            "question": "Which library is used for building mobile apps with React Native?",
-            "options": [
-                "React Native",
-                "React",
-                "React Mobile",
-                "ReactJS",
-                "NativeScript"
-            ],
-            "answer": "React Native"
-        },
-        {
-            "id": 2,
-            "question": "Which component is used to display text in React Native?",
-            "options": [
-                "<Text>",
-                "<Label>",
-                "<Paragraph>",
-                "<TextView>"
-            ],
-            "answer": "<Text>"
-        },
-        {
-            "id": 3,
-            "question": "Which component is used to create a scrollable view in React Native?",
-            "options": [
-                "<ScrollView>",
-                "<View>",
-                "<FlatList>",
-                "<ListView>"
-            ],
-            "answer": "<ScrollView>"
-        },
-        {
-            "id": 4,
-            "question": "Which component is used to handle user touches in React Native?",
+            "question": "Which components handle touch events?",
             "options": [
                 "<TouchableOpacity>",
                 "<Pressable>",
-                "Both of the above",
+                "<Button>",
+                "<View>"
+            ],
+            "answer": [
+                "<TouchableOpacity>",
+                "<Pressable>",
                 "<Button>"
-            ],
-            "answer": "Both of the above"
+            ]
         },
         {
-            "id": 5,
-            "question": "How do you apply styles in React Native?",
+            "id": 2,
+            "question": "Which components can scroll content?",
             "options": [
-                "Using StyleSheet.create()",
-                "Using CSS files",
-                "Inline styles",
-                "Using styled-components"
-            ],
-            "answer": "Using StyleSheet.create()"
-        },
-        {
-            "id": 6,
-            "question": "Which component is used to display an image in React Native?",
-            "options": [
-                "<Image>",
-                "<img>",
-                "<Picture>",
-                "<Photo>"
-            ],
-            "answer": "<Image>"
-        },
-        {
-            "id": 7,
-            "question": "Which hook is commonly used for state management in React Native?",
-            "options": [
-                "useState",
-                "useEffect",
-                "useRef",
-                "useContext"
-            ],
-            "answer": "useState"
-        },
-        {
-            "id": 8,
-            "question": "Which component is optimized for large lists in React Native?",
-            "options": [
-                "<FlatList>",
                 "<ScrollView>",
+                "<FlatList>",
                 "<ListView>",
                 "<SectionList>"
             ],
-            "answer": "<FlatList>"
+            "answer": [
+                "<ScrollView>",
+                "<FlatList>",
+                "<SectionList>"
+            ]
         },
         {
-            "id": 9,
-            "question": "Which component is used to get user input in React Native?",
+            "id": 3,
+            "question": "Which components show text?",
             "options": [
-                "<TextInput>",
-                "<Input>",
-                "<FormInput>",
-                "<InputField>"
+                "<Text>",
+                "<Label>",
+                "<Paragraph>"
             ],
-            "answer": "<TextInput>"
+            "answer": [
+                "<Text>"
+            ]
         },
         {
-            "id": 10,
-            "question": "Which property is used to make a component take the full available space?",
+            "id": 4,
+            "question": "Which components are used for layout?",
             "options": [
-                "flex: 1",
-                "width: 100%",
-                "height: 100%",
-                "flexGrow: 1"
+                "<View>",
+                "<SafeAreaView>",
+                "<ScrollView>",
+                "<Container>"
             ],
-            "answer": "flex: 1"
+            "answer": [
+                "<View>",
+                "<SafeAreaView>",
+                "<ScrollView>"
+            ]
+        },
+        {
+            "id": 5,
+            "question": "Which properties help with flexBox layout?",
+            "options": [
+                "flex",
+                "justifyContent",
+                "alignItems",
+                "flexDirection"
+            ],
+            "answer": [
+                "flex",
+                "justifyContent",
+                "alignItems",
+                "flexDirection"
+            ]
+        },
+        {
+            "id": 6,
+            "question": "Which methods reload or refresh the app?",
+            "options": [
+                "shake device",
+                "Reload",
+                "npx react-native start"
+            ],
+            "answer": [
+                "shake device",
+                "Reload"
+            ]
         }
     ]
 }

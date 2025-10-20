@@ -5,14 +5,13 @@ import { QuizContext } from '../context/QuizContext';
 import { useNavigation, useRoute } from '@react-navigation/native';
 import { CategoryType } from '../data/types';
 
-
 export default function QuizScreen() {
     const route = useRoute();
     const { category }: any = route.params;
     const navigation = useNavigation();
     const { setLastScore } = useContext(QuizContext);
     const [currentIndex, setCurrentIndex] = useState(0);
-    const [selectedOption, setSelectedOption] = useState<string | null>(null);
+    const [selectedOptions, setSelectedOptions] = useState<string[]>([]);
     const [score, setScore] = useState(0);
     const [answersSummary, setAnswersSummary] = useState<any[]>([]);
 
@@ -27,26 +26,54 @@ export default function QuizScreen() {
     }
 
     const currentQuestion = questions[currentIndex];
+    const isMultiAnswer = Array.isArray(currentQuestion?.answer);
+
+    const toggleOption = (option: string) => {
+        if (isMultiAnswer) {
+            setSelectedOptions((prev) =>
+                prev?.includes(option)
+                    ? prev?.filter((opt) => opt !== option)
+                    : [...prev, option]
+            );
+        } else {
+            setSelectedOptions([option]);
+        }
+    };
 
     const handleNext = () => {
-        if (!selectedOption) return Alert.alert('Please select an option!');
+        if (selectedOptions?.length === 0) {
+            Alert.alert('Please select an option!');
+            return;
+        }
 
-        const isCorrect = selectedOption === currentQuestion.answer;
+        let isCorrect = false;
+
+        if (Array.isArray(currentQuestion?.answer)) {
+            const correctAnswers = currentQuestion?.answer;
+            isCorrect =
+                correctAnswers?.length === selectedOptions?.length &&
+                correctAnswers?.every((a) => selectedOptions?.includes(a));
+        } else {
+            const correctAnswer = currentQuestion?.answer;
+            isCorrect = selectedOptions[0] === correctAnswer;
+        }
+
+
         const updatedScore = isCorrect ? score + 1 : score;
 
         const answerDetails = {
-            question: currentQuestion.question,
-            options: currentQuestion.options,
-            correctAnswer: currentQuestion.answer,
-            selectedAnswer: selectedOption,
+            question: currentQuestion?.question,
+            options: currentQuestion?.options,
+            correctAnswer: currentQuestion?.answer,
+            selectedAnswer: isMultiAnswer ? selectedOptions : selectedOptions[0],
             isCorrect,
         };
 
         setAnswersSummary((prev) => [...prev, answerDetails]);
 
-        if (currentIndex + 1 < questions.length) {
+        if (currentIndex + 1 < questions?.length) {
             setCurrentIndex(currentIndex + 1);
-            setSelectedOption(null);
+            setSelectedOptions([]);
             setScore(updatedScore);
         } else {
             setLastScore(updatedScore);
@@ -55,9 +82,9 @@ export default function QuizScreen() {
                 params: {
                     summary: [...answersSummary, answerDetails],
                     score: updatedScore,
-                    total: questions.length,
-                    category
-                }
+                    total: questions?.length,
+                    category,
+                },
             } as never);
         }
     };
@@ -65,25 +92,31 @@ export default function QuizScreen() {
     return (
         <View style={styles.container}>
             <Text style={styles.progress}>
-                {category} Quiz: Question {currentIndex + 1} of {questions.length}
+                {category} Quiz: Question {currentIndex + 1} of {questions?.length}
             </Text>
-            <Text style={styles.question}>{currentQuestion.question}</Text>
+
+            <Text style={styles.question}>{currentQuestion?.question}</Text>
 
             <FlatList
-                data={currentQuestion.options}
+                data={currentQuestion?.options}
                 keyExtractor={(item) => item}
-                renderItem={({ item }) => (
-                    <TouchableOpacity
-                        style={[styles.option, selectedOption === item && styles.optionSelected]}
-                        onPress={() => setSelectedOption(item)}
-                    >
-                        <Text style={styles.optionText}>{item}</Text>
-                    </TouchableOpacity>
-                )}
+                renderItem={({ item }) => {
+                    const isSelected = selectedOptions?.includes(item);
+                    return (
+                        <TouchableOpacity
+                            style={[styles.option, isSelected && styles.optionSelected]}
+                            onPress={() => toggleOption(item)}
+                        >
+                            <Text style={styles.optionText}>{item}</Text>
+                        </TouchableOpacity>
+                    );
+                }}
             />
 
             <TouchableOpacity style={styles.btn} onPress={handleNext}>
-                <Text style={styles.btnText}>{currentIndex + 1 === questions.length ? 'Finish' : 'Next'}</Text>
+                <Text style={styles.btnText}>
+                    {currentIndex + 1 === questions.length ? 'Finish' : 'Next'}
+                </Text>
             </TouchableOpacity>
         </View>
     );
