@@ -31,3 +31,5 @@ yarn install
 ```bash
 npm run android
 ```
+
+![Demo GIF](/assets/quiz.gif)
