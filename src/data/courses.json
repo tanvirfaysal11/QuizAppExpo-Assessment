@@ -1,0 +1,12 @@
+[
+    {
+        "id": "c1",
+        "title": "React Native for Beginners",
+        "description": "Learn to build mobile apps using React Native."
+    },
+    {
+        "id": "c2",
+        "title": "Advanced JavaScript",
+        "description": "Deep dive into modern JavaScript features and patterns."
+    }
+]
